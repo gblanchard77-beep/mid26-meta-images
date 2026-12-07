@@ -1,0 +1,10 @@
+# Deployed as mid26-meta-images on scintillating-upliftment (same project as the other image hosts).
+# Serverless (sleep after idle) matches kcwt-meta-images and keeps incremental cost low.
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+
+[deploy]
+healthcheckPath = "/health"
+healthcheckTimeout = 30
+restartPolicyType = "ON_FAILURE"
